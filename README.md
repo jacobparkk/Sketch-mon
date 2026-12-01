@@ -1,5 +1,7 @@
 # Sketch-Mon ✏️
 
+**[▶ Live demo](https://jacobparkk.github.io/Sketch-mon/)**
+
 One Pokémon. One minute. No peeking. A complete React + TypeScript + Vite single-page game with Tailwind CSS v4 and a responsive lavender-and-paper visual theme.
 
 ## Run locally
